@@ -16,6 +16,8 @@ header{
     top: 0;
     box-shadow: 0 3px 6px -1px rgba(46, 103, 61, 0.1);
     margin-bottom: 25px;
+    padding: 10px;
+
 }
 
 .menu{
@@ -23,6 +25,7 @@ header{
     gap: 30px;
     margin-left: auto;
     margin-right: auto;
+    
 }
 header p {
   font-size: 1.5rem;
@@ -143,6 +146,9 @@ img{
     padding: 25px;
 
 }
+#contact p{
+    font-weight: bold;
+}
 
 .chan-trang {
     text-align: center;
@@ -152,4 +158,45 @@ img{
     margin-top: 30px;
     font-size: 13px;
     border-top: 1px solid #333;
+}
+
+.form{
+    font-weight: bold;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 40px;
+}
+.form-group label{
+    width: 400px;
+    flex-shrink: 0;
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root {
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+  --card-bg: #ffffff;
+  --primary-green: #0B5234;
+  --border-color: #e2e8f0;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;       /* Nền tối sâu */
+  --text-color: #f8fafc;     /* Chữ sáng */
+  --card-bg: #1e293b;        /* Nền card tối hơn chút */
+  --primary-green: #1ABE60;  /* Xanh lá sáng hơn để nổi trên nền tối */
+  --border-color: #334155;   /* Viền tối màu */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease; /* Hiệu ứng chuyển đổi mượt mà */
 }

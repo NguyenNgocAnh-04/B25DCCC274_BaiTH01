@@ -1,9 +1,10 @@
 <!DOCTYPE html> 
-<html lang="vi">
+<html lang="vi" >
     <head>
         <meta charset="UTF-8">
         <title>trangChu</title>
         <link rel="stylesheet" href="trangChu.css">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     </head>
     <body>
         <header>
@@ -15,6 +16,7 @@
                 <a href="#contact">Liên Hệ</a>
                 
             </nav>
+            <button id="theme-toggle" class="theme-btn">🌙 Tối / Sáng</button>
         </header>
         <main>
             <section id="about" >
@@ -36,11 +38,11 @@
             </section>
 
             <section id="projects">
-                <span class="tieu-de">
+                <span class="tieu-de" >
                     <h2>Các dự đã làm</h2>
                     <p>-- Mình đã làm được một vài dự án nhỏ như là -- </p>
                 </span> 
-                <span class="project-item">
+                <span class="project-item" >
                     <h4>Dự án 1: Website quản lý chi tiêu</h4>
                     <p>Mình sử dụng HTML5, CSS và JavaScript để viết được trang web này. Nhằm đáp ứng cho xu thế hiện đại, với việc mua sắm trở nên phổ biến dẫn đến khó kiểm soát chi tiêu. Và mỗi tháng đều rơi vào vòng lặp tiêu tiền một cách phung phí.</p>
                 </span>
@@ -62,11 +64,19 @@
                     <li>Số điện thoại: 0389 395 219</li>
                     <li>GitHub: <a href="https://github.com" target="_blank">https://github.com/NguyenNgocAnh-04 </a> </li>
                 </ul>
-                <p>Form liên hệ:</p>
+                <p class="form">Form liên hệ:</p>
                     <form action="#" method="POST" class="contact-form">
                         <div class="form-group">
-                            <label for="fullname">Họ và tên</label>
+                            <label for="fullname">Họ và tên: </label>
                             <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên của bạn" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email: </label>
+                            <input type="email" id="email" name="email" placeholder="Nhập email của bạn" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại: </label>
+                            <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại của bạn" required>
                         </div>
                     </form>
             </section>
@@ -74,7 +84,8 @@
         </main>
     </body>
     <footer class="chan-trang">
-        <p>&copy; 2026 Nguyễn Ngọc Ánh. Bản quyền thuộc về tác giả.</p>
+        <p>&copy; <span id="current-date"></span> Nguyễn Ngọc Ánh. Bản quyền thuộc về tác giả.</p>
     </footer>
+    
     <script src="trangChu.js"></script>
 </html>
